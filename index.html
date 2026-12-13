@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carry · 个人主页</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home" aria-label="Carry 首页">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <g transform="rotate(-13 20 20)" fill="#191916">
+        <circle cx="20" cy="20" r="18" fill="#ffcf48" stroke="#191916" stroke-width="2"/>
+        <ellipse cx="15" cy="16" rx="1.65" ry="3.3"/><ellipse cx="25" cy="16" rx="1.65" ry="3.3"/>
+        <path d="M11 23Q19 35 29 23" stroke="#191916" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      </g>
+    </svg>Carry
+  </a>
+  <nav aria-label="主导航">
+    <a href="#home" aria-current="page">首页</a>
+    <a href="#about">关于我</a>
+    <button id="theme" aria-label="切换到深色模式">
+      <svg viewBox="0 0 24 24" class="moon"><path d="M20.9 14.2A9.2 9.2 0 0 1 9.8 3.1a9.2 9.2 0 1 0 11.1 11.1Z"/></svg>
+      <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+    </button>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <div aria-live="polite">
+      <section id="home">
+        <h1>你好，我是 <span>Carry<svg viewBox="0 0 165 17" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13Q68 -3 161 7Q162 8 159 10Q79 5 7 17Z" fill="#ffca39"/></svg></span></h1>
+        <p>喜欢写代码、拍照和探索有趣的事物。<br>欢迎来到我的个人小站。</p>
+      </section>
+      <section id="about" hidden>
+        <h1>关于我</h1>
+        <p>我是 Carry，喜欢把小想法做成网页。<br>离开屏幕时，我常带着相机散步，记录日常。<br>有好玩的想法？欢迎写信给我。</p>
+      </section>
+    </div>
+    <button id="contact">联系我 <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+  </div>
+  <img class="cat" src="cat.svg" alt="一只黑猫从笔记本电脑后探出头，旁边放着一杯热饮">
+</main>
+<footer>
+  <span>© 2026 Carry</span>
+  <a href="mailto:qiangb50@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4.7" width="20" height="14.6" rx="3"/><path d="m3 6 8 6q1 1 2 0l8-6"/></svg>qiangb50@gmail.com</a>
+</footer>
+<dialog aria-labelledby="contact-title">
+  <button id="close" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  <h2 id="contact-title">联系我</h2>
+  <a href="mailto:qiangb50@gmail.com">qiangb50@gmail.com ↗</a>
+  <button id="copy" aria-live="polite">复制邮箱</button>
+</dialog>
+</body>
+</html>

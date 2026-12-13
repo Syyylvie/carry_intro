@@ -1,0 +1,57 @@
+:root{--bg:#faf9f5;--ink:#1b1b19;--muted:#62625d;--line:#e4e3dc;--accent:#ffcb3d}
+:root.dark{--bg:#343432;--ink:#fffdf6;--muted:#c4c3bb;--line:#41413d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:auto;width:min(84%,1120px);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+button{border:none;background:none;padding:0}
+svg{display:block;width:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+header,footer,nav,.brand,button,footer a,main{display:flex;align-items:center}
+header,footer,main{justify-content:space-between}
+header{padding:38px 0}
+.brand{font-size:25px;font-weight:700;letter-spacing:-1px;gap:10px}
+.brand svg{width:37px;stroke:none;transition:transform .25s}
+.brand:hover svg{transform:rotate(22deg)}
+nav{gap:38px;font-size:15px}
+nav a{position:relative;padding:8px 0;color:var(--muted)}
+nav a:hover,nav a[aria-current],footer a:hover{color:var(--ink)}
+nav a[aria-current]{font-weight:600}
+nav a[aria-current]::after{content:"";position:absolute;bottom:0;left:15%;width:70%;height:3px;border-radius:4px;background:var(--accent)}
+#theme{padding:4px 0 4px 26px;border-left:1px solid var(--line);margin-left:-11px}
+.sun,.dark .moon{display:none}
+.dark .sun{display:block}
+main{flex:1;padding:55px 0 86px}
+.intro{padding-left:2%;width:53%}
+h1{font-size:clamp(40px,4.85vw,66px);letter-spacing:-.055em;line-height:1.25;margin:0;font-weight:700}
+h1 span{display:inline-block;position:relative;font-size:1.09em}
+h1 svg{position:absolute;width:106%;height:.22em;left:-3%;bottom:-.08em;stroke:none;z-index:-1}
+p{font-size:clamp(16px,1.35vw,19px);color:var(--muted);line-height:2;margin:32px 0 36px}
+#contact,#copy{gap:16px;border-radius:40px;padding:15px 26px;background:var(--ink);color:var(--bg);font-weight:500;transition:transform .2s}
+#contact:hover,#copy:hover{transform:translateY(-3px)}
+#contact svg{width:18px;stroke-width:2.2}
+.cat{width:46%;height:auto}
+footer{padding:29px 0 36px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer a{gap:9px}
+footer svg{width:18px;stroke-width:1.6}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:38px;width:min(90%,375px)}
+dialog::backdrop{background:#12120f60}
+dialog a{font-size:19px;border-bottom:2px solid var(--accent)}
+h2{margin:0 0 22px}
+#close{position:absolute;right:17px;top:17px;padding:5px}
+#copy{margin-top:32px;padding:11px 20px;font-size:14px}
+@media(max-width:760px){
+ body{width:87%}
+ header{padding:23px 0}
+ .brand{font-size:21px;gap:6px}
+ .brand svg{width:31px}
+ nav{gap:20px;font-size:14px}
+ #theme{margin:0;padding-left:16px}
+ main{flex-direction:column;justify-content:center;gap:36px;padding:40px 0 52px}
+ .intro{width:100%;padding:0;text-align:center}
+ h1{font-size:clamp(32px,9.5vw,52px)}
+ p{font-size:clamp(14px,3.8vw,17px);margin:22px 0 24px}
+ #contact{margin:auto;padding:13px 22px;font-size:15px}
+ .cat{width:min(92%,360px)}
+ footer{font-size:12px;padding:21px 0 26px}
+ footer a{gap:5px}
+ footer svg{width:15px}
+}

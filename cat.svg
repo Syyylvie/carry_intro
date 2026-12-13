@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400">
+<g stroke="#191918" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- Tail and silhouette -->
+<path d="M365 320C494 356 523 224 477 198C454 185 436 208 454 227C482 262 438 310 380 280" fill="#191918"/>
+<path fill="#191918" d="M170 310Q165 254 192 208C155 178 166 130 179 105L187 39Q189 28 199 36L249 69Q282 61 318 71L369 39Q379 32 380 46L384 116C402 160 398 185 375 213Q414 250 424 310Z"/>
+<path fill="none" d="M184 158l-39-8m40 20-40 6m232-16 40-12m-40 22 42 5"/>
+<g transform="translate(0 -11)"><g fill="#fffdf5" stroke="none">
+<ellipse cx="227" cy="142" rx="22" ry="26"/>
+<ellipse cx="311" cy="142" rx="22" ry="26"/>
+</g>
+<g fill="#191918"><ellipse cx="222" cy="146" rx="8" ry="13"/><ellipse cx="306" cy="146" rx="8" ry="13"/></g>
+<path stroke="#fffdf5" stroke-width="3.3" fill="none" d="M258 171q5 8 11 0 6 8 11 0"/>
+<path stroke="#fffdf5" fill="#fffdf5" d="M266 164h6l-3 3Z"/>
+</g><!-- Laptop -->
+<path fill="#e1e1dc" d="M131 186Q128 174 141 174H340Q350 174 352 184L383 318H160Z"/>
+<path fill="#f3f2ed" d="M124 187Q121 174 134 174H333Q343 174 345 184L376 318H152Z"/>
+<path fill="#dadad4" d="M152 314H436V318Q436 329 422 329H167Q152 329 152 314Z"/>
+<g transform="translate(246 246) rotate(-12)" fill="#191918" stroke="none">
+<ellipse cx="-15" cy="-4" rx="4" ry="6" transform="rotate(-16 -15 -4)"/>
+<ellipse cx="15" cy="-4" rx="4" ry="6" transform="rotate(16 15 -4)"/>
+<ellipse cx="-6" cy="-12" rx="4" ry="6"/><ellipse cx="6" cy="-12" rx="4" ry="6"/>
+<path d="M-13 9Q-14 3-5-2Q0-6 5-2Q14 4 13 9Q12 15 5 13Q0 11-5 13Q-13 15-13 9"/>
+</g>
+<!-- Mug -->
+<path fill="none" stroke-width="3.5" d="M70 239c12-12-11-18 2-31m18 29c13-19-14-20 1-41"/>
+<path fill="#ffce43" fill-rule="evenodd" d="M58 264C11 253 12 314 61 307ZM55 276C29 269 29 297 56 295Z"/>
+<path fill="#ffce43" d="M49 254Q81 252 116 254L114 305Q113 329 92 329H74Q53 328 52 307Z"/>
+<path fill="none" stroke-width="3" d="M75 283v4m15-4v4m-15 9q8 9 15 0"/>
+<path fill="none" d="M17 330Q275 327 517 330"/>
+<!-- Stars -->
+<g fill="#ffce43" stroke-width="3.4">
+<path d="M101 76Q105 105 128 107Q105 109 101 137Q97 110 75 107Q98 104 101 76Z"/>
+<path d="M448 60Q450 80 466 82Q450 84 448 104Q445 85 430 82Q445 79 448 60Z"/>
+</g>
+<path fill="none" d="M132 45v20m-10-10h20m335 64v18m-9-9h18"/>
+</g>
+</svg>
